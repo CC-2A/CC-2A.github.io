@@ -34,8 +34,9 @@
     .douche-duo {grid-column:1;grid-row:1}
     .douche-duo figcaption {position:absolute;top:12px;left:12px;padding:5px 12px;color:white;background:var(--navy-900);font-size:.77rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;pointer-events:none}
     .douche-duo figure:last-child figcaption {color:var(--navy-950);background:var(--gold-500)}
-    .douche-etapes {margin:24px 0}
-    .douche-etapes img {aspect-ratio:1.6}
+    .douche-etapes {margin:24px 0;grid-template-columns:repeat(3,minmax(0,1fr))}
+    .douche-etapes img {aspect-ratio:4/5}
+    .douche-etapes figure:first-child img {object-position:30% center}
     .douche-etapes figcaption {font-size:.86rem;font-weight:700;margin-top:8px;line-height:1.35}
     @media(max-width:900px) {
       .douche-chantier .container {grid-template-columns:minmax(0,1fr);max-width:640px;gap:20px}
@@ -115,15 +116,19 @@
         <p class="section-label">Rénovation de douche à Ajaccio</p>
         <h2 id="titre-douche">Remplacement d’un receveur affaissé</h2>
         <p>Un défaut de pose avait provoqué l’affaissement de l’ancien bac à douche dans un angle. Après la dépose, nous avons pu accéder au plancher et à l’évacuation.</p>
-        <p>Une poutre a été renforcée par le dessous avant la pose du nouveau receveur blanc. Nous avons ensuite installé la porte vitrée et réalisé les joints de finition.</p>
+        <p>Nous avons renforcé une poutre sous le plancher et préparé le support du nouveau receveur blanc. Après la pose du bac et de la porte vitrée, nous avons réalisé les joints de finition.</p>
         <div class="douche-photos douche-etapes">
           <figure>
             <a href="ajaccio-depose-receveur.webp"><img src="ajaccio-depose-receveur.webp" width="1100" height="508" loading="lazy" decoding="async" alt="Plancher et évacuation visibles après la dépose du bac à douche"></a>
-            <figcaption>Après la dépose du bac</figcaption>
+            <figcaption>Dépose du bac</figcaption>
           </figure>
           <figure>
-            <a href="ajaccio-renfort-poutre.webp"><img src="ajaccio-renfort-poutre.webp" width="1152" height="1536" loading="lazy" decoding="async" alt="Renfort en bois maintenu par des serre-joints sous le plancher de la douche"></a>
+            <a href="ajaccio-renfort-poutre-fixe.jpg"><img src="ajaccio-renfort-poutre-fixe.jpg" width="1152" height="1536" loading="lazy" decoding="async" alt="Pièces de bois fixées de part et d’autre de la poutre sous le plancher de la douche"></a>
             <figcaption>Renfort de la poutre</figcaption>
+          </figure>
+          <figure>
+            <a href="ajaccio-support-receveur.jpg"><img src="ajaccio-support-receveur.jpg" width="1152" height="1536" loading="lazy" decoding="async" alt="Support préparé avec une réservation pour l’évacuation du nouveau receveur"></a>
+            <figcaption>Préparation du support</figcaption>
           </figure>
         </div>
         <a class="btn btn-primary" href="/#contact">Parler de votre projet de douche</a>
